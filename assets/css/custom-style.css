@@ -136,3 +136,18 @@ footer.main-footer .footer-text a:hover {
 
 
 
+
+/* 提升小号文字可读性（>=12px） */
+.text-xs{font-size:12px!important;}
+
+/* 友情链接触控区域满足最小尺寸 */
+.friendlink .card-body a{display:inline-flex;align-items:center;min-height:28px;padding:2px 6px;margin:2px 4px;}
+
+/* 第三方统计/广告授权提示 */
+.cookie-consent{position:fixed;left:0;right:0;bottom:0;z-index:99999;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 12px;padding:10px 16px;background:#fff;border-top:1px solid #dee2e6;box-shadow:0 -2px 8px rgba(0,0,0,.08);font-size:13px;color:#343a40;}
+.cookie-consent[hidden]{display:none;}
+.cookie-consent p{margin:0;}
+.cookie-consent-actions{display:flex;gap:8px;}
+.cookie-consent button{min-height:32px;padding:4px 14px;border-radius:4px;border:1px solid #dc3545;background:#dc3545;color:#fff;font-size:13px;line-height:1.4;cursor:pointer;}
+.cookie-consent button[data-consent="rejected"]{background:#fff;color:#495057;border-color:#ced4da;}
+.io-black-mode .cookie-consent{background:#1c1c1e;color:#f1f1f1;border-color:#333;}
