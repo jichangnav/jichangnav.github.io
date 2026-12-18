@@ -4,7 +4,7 @@
 
   var queue = [];
   var active = 0;
-  var maxActive = 3;
+  var maxActive = 6;
 
   function pump() {
     while (active < maxActive && queue.length) {
